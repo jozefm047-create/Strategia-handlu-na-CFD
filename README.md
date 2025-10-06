@@ -1,0 +1,1 @@
+# Strategia-handlu-na-CFD
